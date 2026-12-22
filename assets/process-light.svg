@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 188" width="100%" role="img" aria-label="How a test becomes a verdict: Observe, Isolate, Automate, Verdict">
+  <title>How a Test Becomes a Verdict</title>
+  <desc>Four-stage stepped quality assurance workflow from observing real routes to issuing an evidence-based verdict</desc>
+  <style>
+    .serif { font-family: Georgia, 'Times New Roman', Times, serif; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+  </style>
+
+  <!-- Sheet background -->
+  <rect x="1" y="1" width="998" height="186" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- Section header -->
+  <text x="24" y="30" class="mono" font-size="11" font-weight="700" fill="#1f2328" letter-spacing="0.6">WORKFLOW SCHEMATIC</text>
+  <text x="176" y="30" class="sans" font-size="12.5" fill="#424a53">How a test becomes a release verdict</text>
+  <text x="976" y="30" class="mono" font-size="10.5" fill="#1a7f37" text-anchor="end">4 STAGES · EVIDENCE DRIVEN</text>
+  <line x1="24" y1="42" x2="976" y2="42" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- Stepped asymmetric stages -->
+  <g>
+    <rect x="24" y="58" width="224" height="92" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+    <rect x="24" y="58" width="32" height="3" fill="#57606a"/>
+    <text x="38" y="82" class="mono" font-size="10.5" font-weight="700" fill="#57606a">01 / OBSERVE</text>
+    <text x="38" y="106" class="sans" font-size="14" font-weight="700" fill="#1f2328">Read real routes &amp; state</text>
+    <text x="38" y="128" class="sans" font-size="11.5" fill="#424a53">Map user flows before asserting.</text>
+    <path d="M248 102 H257 V118 H266" fill="none" stroke="#57606a" stroke-width="1.2"/><circle cx="266" cy="118" r="2.5" fill="#57606a"/>
+  </g>
+  <g>
+    <rect x="266" y="74" width="224" height="92" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+    <rect x="266" y="74" width="32" height="3" fill="#57606a"/>
+    <text x="280" y="98" class="mono" font-size="10.5" font-weight="700" fill="#57606a">02 / ISOLATE</text>
+    <text x="280" y="122" class="sans" font-size="14" font-weight="700" fill="#1f2328">Narrow the failure</text>
+    <text x="280" y="144" class="sans" font-size="11.5" fill="#424a53">Turn bugs into exact repro steps.</text>
+    <path d="M490 118 H499 V102 H508" fill="none" stroke="#57606a" stroke-width="1.2"/><circle cx="508" cy="102" r="2.5" fill="#57606a"/>
+  </g>
+  <g>
+    <rect x="508" y="58" width="224" height="92" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
+    <rect x="508" y="58" width="32" height="3" fill="#57606a"/>
+    <text x="522" y="82" class="mono" font-size="10.5" font-weight="700" fill="#57606a">03 / AUTOMATE</text>
+    <text x="522" y="106" class="sans" font-size="14" font-weight="700" fill="#1f2328">Guard regressions</text>
+    <text x="522" y="128" class="sans" font-size="11.5" fill="#424a53">Run Playwright &amp; agent checks.</text>
+    <path d="M732 102 H741 V118 H750" fill="none" stroke="#57606a" stroke-width="1.2"/><circle cx="750" cy="118" r="2.5" fill="#1a7f37"/>
+  </g>
+  <g>
+    <rect x="750" y="74" width="224" height="92" rx="6" fill="#dafbe1" stroke="#2da44e" stroke-width="1.2"/>
+    <rect x="750" y="74" width="224" height="3" fill="#1a7f37"/>
+    <text x="764" y="98" class="mono" font-size="10.5" font-weight="700" fill="#1a7f37">04 / VERDICT</text>
+    <text x="764" y="122" class="sans" font-size="14" font-weight="700" fill="#1f2328">Judge by evidence</text>
+    <text x="764" y="144" class="sans" font-size="11.5" fill="#424a53">Ship on proof, not guesswork.</text>
+    
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 160" width="100%" role="img" aria-label="Understand the process to judge the result.">
+  <title>Understand the process to judge the result.</title>
+  <desc>Editorial colophon pull-quote: Understand the process to judge the result.</desc>
+  <style>
+    .serif { font-family: Georgia, 'Times New Roman', Times, serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+  </style>
+
+  <rect x="1" y="1" width="998" height="158" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+
+  <!-- Corner print crop marks -->
+  <path d="M11 16 H21 M16 11 V21" stroke="#6e7681" stroke-width="1" opacity="0.7"/>
+  <path d="M979 16 H989 M984 11 V21" stroke="#6e7681" stroke-width="1" opacity="0.7"/>
+  <path d="M11 144 H21 M16 139 V149" stroke="#6e7681" stroke-width="1" opacity="0.7"/>
+  <path d="M979 144 H989 M984 139 V149" stroke="#6e7681" stroke-width="1" opacity="0.7"/>
+
+  <!-- Sculptural low-contrast serif quotation watermarks -->
+  <text x="58" y="142" class="serif" font-size="148" font-weight="700" fill="#21262d">&#8220;</text>
+  <text x="942" y="142" class="serif" font-size="148" font-weight="700" fill="#21262d" text-anchor="end">&#8221;</text>
+
+  <!-- Inner editorial hairline rules -->
+  <line x1="120" y1="34" x2="880" y2="34" stroke="#30363d" stroke-width="1"/>
+  <rect x="468" y="32" width="64" height="4" rx="2" fill="#3fb950"/>
+
+  <!-- Pull-quote text (strictly no name, no handle, no em dash) -->
+  <text x="500" y="92" class="serif" font-size="29" font-style="italic" font-weight="400" fill="#f0f6fc" text-anchor="middle">&#8220;Understand the process to judge the result.&#8221;</text>
+
+  <line x1="120" y1="126" x2="880" y2="126" stroke="#30363d" stroke-width="1"/>
+</svg>
