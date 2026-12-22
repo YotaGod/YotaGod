@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 20" width="100%" role="presentation">
+  <defs>
+    <linearGradient id="divLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#a78bfa" stop-opacity="0.8"/>
+      <stop offset="75%" stop-color="#34d399" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .orb { animation: slide 5.5s ease-in-out infinite; }
+      @keyframes slide {
+        0% { transform: translateX(120px); opacity: 0; }
+        15% { opacity: 1; }
+        85% { opacity: 1; }
+        100% { transform: translateX(880px); opacity: 0; }
+      }
+    </style>
+  </defs>
+  <line x1="40" y1="10" x2="960" y2="10" stroke="url(#divLine)" stroke-width="1.5"/>
+  <g class="orb">
+    <circle cx="0" cy="10" r="3.5" fill="#38bdf8"/>
+    <circle cx="0" cy="10" r="7" fill="#38bdf8" opacity="0.25"/>
+  </g>
+</svg>

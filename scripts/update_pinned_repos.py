@@ -18,6 +18,7 @@ LANG_META = {
     "CSS":              ("1572B6", "css3",          "white"),
     "Jupyter Notebook": ("F37626", "jupyter",       "white"),
     "Shell":            ("4EAA25", "gnubash",       "white"),
+    "PowerShell":       ("5391FE", "powershell",    "white"),
     "Go":               ("00ADD8", "go",            "white"),
     "Rust":             ("000000", "rust",          "white"),
     "Java":             ("007396", "openjdk",       "white"),
@@ -37,8 +38,8 @@ def make_badge(lang: str) -> str:
     color, logo, text_color = LANG_META.get(lang, ("555555", lang.lower().replace(" ", ""), "white"))
     label = lang.replace(" ", "%20")
     return (
-        f"![{lang}](https://img.shields.io/badge/-{label}-{color}"
-        f"?logo={logo}&logoColor={text_color}&style=flat)"
+        f"![{lang}](https://img.shields.io/badge/{label}-{color}"
+        f"?style=flat-square&logo={logo}&logoColor={text_color})"
     )
 
 def graphql(query: str, token: str) -> dict:
@@ -70,6 +71,7 @@ def main():
               name
               description
               url
+              homepageUrl
               primaryLanguage {{ name }}
             }}
           }}
@@ -95,16 +97,20 @@ def main():
 
     # Build markdown table
     rows = [
-        "| 🚀 Project | 📝 Description | 🛠 Stack |",
-        "|:---|:---|:---:|",
+        "| 🚀 Project | 📝 Overview | 🛠 Stack | 🔗 Links |",
+        "|:---|:---|:---:|:---:|",
     ]
     for repo in repos:
-        name  = repo["name"]
-        raw_desc = (repo.get("description") or "—").replace("|", "\\|")
-        desc  = raw_desc[:80] + "…" if len(raw_desc) > 80 else raw_desc
-        url   = repo["url"]
-        lang  = (repo.get("primaryLanguage") or {}).get("name", "")
-        rows.append(f"| [**{name}**]({url}) | {desc} | {make_badge(lang)} |")
+        name     = repo["name"]
+        raw_desc = (repo.get("description") or "—").strip().replace("|", "\\|")
+        desc     = raw_desc[:115].rstrip() + "…" if len(raw_desc) > 115 else raw_desc
+        url      = repo["url"]
+        homepage = (repo.get("homepageUrl") or "").strip()
+        lang     = (repo.get("primaryLanguage") or {}).get("name", "")
+        links    = f"[Code]({url})"
+        if homepage.startswith(("http://", "https://")):
+            links += f" · [Demo ↗]({homepage})"
+        rows.append(f"| [**{name}**]({url}) | {desc} | {make_badge(lang)} | {links} |")
 
     table = "\n".join(rows)
 

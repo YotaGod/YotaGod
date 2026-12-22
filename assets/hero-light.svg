@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" width="100%" role="img" aria-label="Rizalul — YotaGod Profile Banner">
+  <title>Rizalul — YotaGod</title>
+  <desc>Full-Stack Architect, AI Agent Toolmaker, Data &amp; ML Builder from Indonesia</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#7c3aed" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0284c7" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="orbBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#e2e8f0" opacity="0.85"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="996" height="276" rx="18"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      .spin-slow { transform-origin: 112px 140px; animation: spin 26s linear infinite; }
+      .spin-rev { transform-origin: 112px 140px; animation: spinRev 18s linear infinite; }
+      .pulse { animation: pulse 2.4s ease-in-out infinite; }
+      .scan { animation: scan 7s ease-in-out infinite; }
+      .blink { animation: blink 1.1s steps(2, start) infinite; }
+      .bar1 { transform-origin: 0 18px; animation: eq 1.4s ease-in-out infinite; }
+      .bar2 { transform-origin: 0 18px; animation: eq 1.1s ease-in-out 0.2s infinite; }
+      .bar3 { transform-origin: 0 18px; animation: eq 1.6s ease-in-out 0.4s infinite; }
+      .bar4 { transform-origin: 0 18px; animation: eq 1.2s ease-in-out 0.1s infinite; }
+      .bar5 { transform-origin: 0 18px; animation: eq 1.5s ease-in-out 0.35s infinite; }
+      .role1 { opacity: 1; animation: roleCycle 16s ease-in-out -0.8s infinite; }
+      .role2 { opacity: 0; animation: roleCycle 16s ease-in-out 3.2s infinite; }
+      .role3 { opacity: 0; animation: roleCycle 16s ease-in-out 7.2s infinite; }
+      .role4 { opacity: 0; animation: roleCycle 16s ease-in-out 11.2s infinite; }
+      @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes spinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @keyframes scan { 0% { transform: translateX(-260px); } 100% { transform: translateX(1180px); } }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes eq { 0%, 100% { transform: scaleY(0.35); } 50% { transform: scaleY(1); } }
+      @keyframes roleCycle {
+        0% { opacity: 0; transform: translateY(6px); }
+        4%, 21% { opacity: 1; transform: translateY(0px); }
+        25%, 100% { opacity: 0; transform: translateY(-6px); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Background -->
+    <rect x="0" y="0" width="1000" height="280" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="1000" height="280" fill="url(#dotGrid)"/>
+
+    <!-- Ambient glow orbs -->
+    <circle cx="130" cy="140" r="190" fill="url(#orbBlue)"/>
+    <circle cx="830" cy="60" r="210" fill="url(#orbViolet)"/>
+
+    <!-- Subtle animated scan sweep -->
+    <rect class="scan" x="0" y="0" width="220" height="280" fill="url(#scanGrad)"/>
+
+    <!-- Architectural corner brackets -->
+    <path d="M22 34 L22 22 L34 22" fill="none" stroke="#0284c7" stroke-width="1.5" opacity="0.6"/>
+    <path d="M966 22 L978 22 L978 34" fill="none" stroke="#7c3aed" stroke-width="1.5" opacity="0.6"/>
+    <path d="M22 246 L22 258 L34 258" fill="none" stroke="#7c3aed" stroke-width="1.5" opacity="0.6"/>
+    <path d="M966 258 L978 258 L978 246" fill="none" stroke="#059669" stroke-width="1.5" opacity="0.6"/>
+
+    <!-- LEFT: Cyber Garuda / YotaGod Crest -->
+    <g>
+      <!-- Outer dashed orbital ring -->
+      <circle class="spin-slow" cx="112" cy="140" r="70" fill="none" stroke="#0284c7" stroke-width="1.2" stroke-dasharray="6 8" opacity="0.55"/>
+      <!-- Inner counter-rotating ring -->
+      <circle class="spin-rev" cx="112" cy="140" r="56" fill="none" stroke="#7c3aed" stroke-width="1.2" stroke-dasharray="18 10 4 10" opacity="0.65"/>
+      <!-- Hexagonal crest base -->
+      <polygon points="112,92 154,116 154,164 112,188 70,164 70,116" fill="#ffffff" stroke="url(#accentGrad)" stroke-width="2"/>
+      <!-- Stylized winged Y monogram -->
+      <path d="M88 122 L112 142 L136 122 M95 117 L112 132 L129 117 M112 142 L112 169" fill="none" stroke="url(#accentGrad)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Wing accent chevrons -->
+      <path d="M82 132 L98 144 M142 132 L126 144" fill="none" stroke="#059669" stroke-width="2.2" stroke-linecap="round" opacity="0.9"/>
+      <!-- Orbiting cardinal nodes -->
+      <circle cx="112" cy="70" r="3" fill="#0284c7"/>
+      <circle cx="112" cy="210" r="3" fill="#7c3aed"/>
+      <circle cx="42" cy="140" r="2.5" fill="#059669"/>
+    </g>
+
+    <!-- CENTER: Identity & Animated Role Ticker -->
+    <g transform="translate(216, 0)">
+      <!-- Live status pill -->
+      <rect x="0" y="42" width="260" height="26" rx="13" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+      <circle class="pulse" cx="16" cy="55" r="4" fill="#059669"/>
+      <text x="28" y="59" class="mono" font-size="11" font-weight="600" fill="#475569" letter-spacing="0.5">ONLINE · INDONESIA</text>
+      <!-- Tiny crisp Indonesian flag SVG -->
+      <g transform="translate(168, 49)">
+        <rect x="0" y="0" width="16" height="6" fill="#e11d48" rx="1"/>
+        <rect x="0" y="6" width="16" height="6" fill="#ffffff" rx="1"/>
+        <rect x="0" y="0" width="16" height="12" fill="none" stroke="#cbd5e1" stroke-width="0.7" rx="1"/>
+      </g>
+      <text x="192" y="59" class="mono" font-size="11" font-weight="600" fill="#64748b">· UTC+7</text>
+
+      <!-- Name + Handle -->
+      <text x="0" y="120" class="sans" font-size="48" font-weight="800" fill="#0f172a" letter-spacing="1.5">RIZALUL</text>
+      <rect x="226" y="88" width="118" height="30" rx="8" fill="url(#accentGrad)" opacity="0.16"/>
+      <rect x="226" y="88" width="118" height="30" rx="8" fill="none" stroke="url(#accentGrad)" stroke-width="1.2"/>
+      <text x="285" y="108" class="mono" font-size="15" font-weight="700" fill="#0284c7" text-anchor="middle">@YotaGod</text>
+
+      <!-- Animated rotating role line -->
+      <g transform="translate(0, 152)">
+        <text x="0" y="0" class="mono" font-size="16" font-weight="700" fill="#059669">&gt;_</text>
+        <text x="26" y="0" class="sans role1" font-size="17" font-weight="600" fill="#0f172a">Full-Stack Web Architect &amp; UI Craftsman</text>
+        <text x="26" y="0" class="sans role2" font-size="17" font-weight="600" fill="#0f172a">AI Agent Toolmaker — Creator of blu* Skills</text>
+        <text x="26" y="0" class="sans role3" font-size="17" font-weight="600" fill="#0f172a">Data Science &amp; Deep Learning Explorer</text>
+        <text x="26" y="0" class="sans role4" font-size="17" font-weight="600" fill="#0f172a">Offline Desktop &amp; Indie 2D Game Builder</text>
+      </g>
+
+      <!-- Tagline -->
+      <text x="0" y="184" class="sans" font-size="13.5" fill="#64748b">Turning ideas into clean systems, AI workflows, and playful software.</text>
+
+      <!-- Stack micro-pills -->
+      <g transform="translate(0, 206)">
+        <rect x="0" y="0" width="98" height="26" rx="7" fill="#eff6ff" stroke="#bfdbfe"/>
+        <circle cx="14" cy="13" r="3.5" fill="#3178C6"/>
+        <text x="24" y="17" class="mono" font-size="11.5" font-weight="600" fill="#0f172a">TypeScript</text>
+
+        <rect x="108" y="0" width="76" height="26" rx="7" fill="#eff6ff" stroke="#bfdbfe"/>
+        <circle cx="122" cy="13" r="3.5" fill="#3776AB"/>
+        <text x="132" y="17" class="mono" font-size="11.5" font-weight="600" fill="#0f172a">Python</text>
+
+        <rect x="194" y="0" width="58" height="26" rx="7" fill="#eff6ff" stroke="#bfdbfe"/>
+        <circle cx="208" cy="13" r="3.5" fill="#777BB4"/>
+        <text x="218" y="17" class="mono" font-size="11.5" font-weight="600" fill="#0f172a">PHP</text>
+
+        <rect x="262" y="0" width="96" height="26" rx="7" fill="#eff6ff" stroke="#bfdbfe"/>
+        <circle cx="276" cy="13" r="3.5" fill="#7c3aed"/>
+        <text x="286" y="17" class="mono" font-size="11.5" font-weight="600" fill="#0f172a">AI Agents</text>
+      </g>
+    </g>
+
+    <!-- RIGHT: Telemetry HUD Panel -->
+    <g transform="translate(696, 36)">
+      <rect x="0" y="0" width="268" height="208" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+      <!-- HUD Header bar -->
+      <line x1="0" y1="34" x2="268" y2="34" stroke="#e2e8f0" stroke-width="1"/>
+      <circle cx="18" cy="17" r="4.5" fill="#ff5f56"/>
+      <circle cx="33" cy="17" r="4.5" fill="#ffbd2e"/>
+      <circle cx="48" cy="17" r="4.5" fill="#27c93f"/>
+      <text x="254" y="21" class="mono" font-size="10.5" font-weight="600" fill="#64748b" text-anchor="end">TELEMETRY // LIVE</text>
+
+      <!-- Signal equalizer + header -->
+      <text x="18" y="58" class="mono" font-size="10.5" font-weight="700" fill="#0284c7" letter-spacing="0.8">SIGNAL.ACTIVITY</text>
+      <g transform="translate(212, 44)">
+        <rect class="bar1" x="0" y="0" width="4" height="18" rx="2" fill="#0284c7"/>
+        <rect class="bar2" x="8" y="0" width="4" height="18" rx="2" fill="#7c3aed"/>
+        <rect class="bar3" x="16" y="0" width="4" height="18" rx="2" fill="#059669"/>
+        <rect class="bar4" x="24" y="0" width="4" height="18" rx="2" fill="#0284c7"/>
+        <rect class="bar5" x="32" y="0" width="4" height="18" rx="2" fill="#7c3aed"/>
+      </g>
+
+      <!-- Telemetry rows -->
+      <g class="mono" font-size="11.5">
+        <text x="18" y="88" fill="#64748b">ECOSYSTEM</text>
+        <text x="250" y="88" fill="#0f172a" font-weight="600" text-anchor="end">blu* AI Skills</text>
+
+        <line x1="18" y1="99" x2="250" y2="99" stroke="#e2e8f0" stroke-dasharray="3 3"/>
+
+        <text x="18" y="118" fill="#64748b">DOMAINS</text>
+        <text x="250" y="118" fill="#0f172a" font-weight="600" text-anchor="end">Web · AI · Data · Game</text>
+
+        <line x1="18" y1="129" x2="250" y2="129" stroke="#e2e8f0" stroke-dasharray="3 3"/>
+
+        <text x="18" y="148" fill="#64748b">REPOS</text>
+        <text x="250" y="148" fill="#059669" font-weight="700" text-anchor="end">19+ Shipped</text>
+
+        <line x1="18" y1="159" x2="250" y2="159" stroke="#e2e8f0" stroke-dasharray="3 3"/>
+
+        <text x="18" y="182" fill="#059669">$</text>
+        <text x="30" y="182" fill="#475569">craft --daily</text>
+        <rect class="blink" x="128" y="171" width="7" height="13" rx="1.5" fill="#0284c7"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="2" y="2" width="996" height="276" rx="18" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+</svg>
