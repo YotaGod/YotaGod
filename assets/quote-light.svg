@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 124" width="100%" role="img" aria-label="Understand the process to judge the result.">
+  <title>Understand the process to judge the result.</title>
+  <desc>Editorial pull-quote: Understand the process to judge the result.</desc>
+  <style>
+    .serif { font-family: Georgia, 'Times New Roman', Times, serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+  </style>
+
+  <rect x="0" y="0" width="1000" height="124" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- Editorial inner framing lines -->
+  <line x1="40" y1="22" x2="960" y2="22" stroke="#d0d7de" stroke-width="1"/>
+  <line x1="40" y1="102" x2="960" y2="102" stroke="#d0d7de" stroke-width="1"/>
+
+  <!-- Small green accent bracket marks -->
+  <rect x="40" y="20" width="36" height="4" rx="2" fill="#1a7f37"/>
+  <rect x="924" y="100" width="36" height="4" rx="2" fill="#1a7f37"/>
+
+  <!-- Quote text (no name, no handle, no em dash) -->
+  <text x="500" y="70" class="serif" font-size="25" font-style="italic" font-weight="400" fill="#1f2328" text-anchor="middle">&#8220;Understand the process to judge the result.&#8221;</text>
+</svg>

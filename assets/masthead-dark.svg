@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 184" width="100%" role="img" aria-label="Rizalul, Software Quality Assurance">
+  <title>Rizalul | Software Quality Assurance</title>
+  <desc>Editorial profile masthead for Rizalul, Software Quality Assurance and Information Systems Graduate</desc>
+  <style>
+    .serif { font-family: Georgia, 'Times New Roman', Times, serif; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+  </style>
+
+  <!-- Canvas -->
+  <rect x="0" y="0" width="1000" height="184" rx="10" fill="#0d1117"/>
+
+  <!-- Top broadsheet double rule -->
+  <line x1="24" y1="18" x2="976" y2="18" stroke="#6e7681" stroke-width="2"/>
+  <line x1="24" y1="23" x2="976" y2="23" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Running metadata line -->
+  <text x="24" y="44" class="mono" font-size="11.5" fill="#8b949e">PROFILE SHEET · INDONESIA</text>
+  <text x="976" y="44" class="mono" font-size="11.5" fill="#8b949e" text-anchor="end">TESTING · AUTOMATION · WEB SYSTEMS</text>
+  <line x1="24" y1="54" x2="976" y2="54" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Main Display Title -->
+  <text x="24" y="114" class="serif" font-size="52" font-weight="700" fill="#f0f6fc" letter-spacing="0.4">Rizalul</text>
+
+  <!-- Subtitle & Credentials -->
+  <text x="26" y="144" class="sans" font-size="16" font-weight="500" fill="#9198a1">Software Quality Assurance · Information Systems Graduate</text>
+
+  <!-- Right: Angled QA Inspection Stamp (ink-press style, no glow) -->
+  <g transform="translate(866, 112) rotate(-6)">
+    <rect x="-86" y="-34" width="172" height="68" rx="6" fill="#12261e" stroke="#238636" stroke-width="1.8"/>
+    <rect x="-80" y="-28" width="160" height="56" rx="3" fill="none" stroke="#3fb950" stroke-width="1" stroke-dasharray="4 3"/>
+    <!-- Checkmark glyph -->
+    <path d="M-64 -1 L-56 7 L-42 -9" fill="none" stroke="#3fb950" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="-30" y="-3" class="mono" font-size="13" font-weight="700" fill="#3fb950" letter-spacing="1.2">QA VERIFIED</text>
+    <text x="-30" y="14" class="mono" font-size="10" fill="#9198a1">PROCESS FIRST</text>
+  </g>
+
+  <!-- Bottom rule -->
+  <line x1="24" y1="166" x2="976" y2="166" stroke="#30363d" stroke-width="1"/>
+  <line x1="24" y1="170" x2="976" y2="170" stroke="#6e7681" stroke-width="1.5"/>
+</svg>

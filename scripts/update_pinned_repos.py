@@ -34,7 +34,7 @@ LANG_META = {
 # ── Helpers ────────────────────────────────────────────────────────────────────
 def make_badge(lang: str) -> str:
     if not lang:
-        return "—"
+        return "-"
     color, logo, text_color = LANG_META.get(lang, ("555555", lang.lower().replace(" ", ""), "white"))
     label = lang.replace(" ", "%20")
     return (
@@ -80,36 +80,36 @@ def main():
     }}
     """
 
-    print("⏳ Fetching pinned repos...")
+    print("Fetching pinned repos...")
     result = graphql(query, token)
 
     if "errors" in result:
         raise RuntimeError(f"GraphQL error: {result['errors']}")
 
     repos = result["data"]["user"]["pinnedItems"]["nodes"]
-    print(f"✅ Found {len(repos)} pinned repo(s):")
+    print(f"Found {len(repos)} pinned repo(s):")
     for r in repos:
-        print(f"   • {r['name']} — {r.get('description', '(no description)')}")
+        print(f"   - {r['name']}: {r.get('description', '(no description)')}")
 
     if not repos:
-        print("⚠️  No pinned repos. Skipping update.")
+        print("No pinned repos. Skipping update.")
         return
 
     # Build markdown table
     rows = [
-        "| 🚀 Project | 📝 Overview | 🛠 Stack | 🔗 Links |",
+        "| Project | Summary | Stack | Links |",
         "|:---|:---|:---:|:---:|",
     ]
     for repo in repos:
         name     = repo["name"]
-        raw_desc = (repo.get("description") or "—").strip().replace("|", "\\|")
-        desc     = raw_desc[:115].rstrip() + "…" if len(raw_desc) > 115 else raw_desc
+        raw_desc = (repo.get("description") or "-").strip().replace("|", "\\|")
+        desc     = raw_desc[:115].rstrip() + "..." if len(raw_desc) > 115 else raw_desc
         url      = repo["url"]
         homepage = (repo.get("homepageUrl") or "").strip()
         lang     = (repo.get("primaryLanguage") or {}).get("name", "")
-        links    = f"[Code]({url})"
+        links    = f"[Repo]({url})"
         if homepage.startswith(("http://", "https://")):
-            links += f" · [Demo ↗]({homepage})"
+            links += f" · [Live]({homepage})"
         rows.append(f"| [**{name}**]({url}) | {desc} | {make_badge(lang)} | {links} |")
 
     table = "\n".join(rows)
