@@ -1,4 +1,4 @@
-<!-- Adaptive Editorial Masthead -->
+<!-- Adaptive Editorial QA Masthead -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/masthead-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/masthead-light.svg" />
@@ -17,8 +17,6 @@
   </a>
 </p>
 
-I work in Software Quality Assurance and study how systems behave before calling them done. Outside testing, I build Playwright agent tooling, full-stack web apps, and small offline desktop utilities.
-
 | AT A GLANCE | |
 |:---|:---|
 | **Name** | Rizalul |
@@ -30,38 +28,54 @@ I work in Software Quality Assurance and study how systems behave before calling
 | **Email** | [Muh.ilhamrizalulfath02@gmail.com](mailto:Muh.ilhamrizalulfath02@gmail.com) |
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/qa-strip-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/qa-strip-light.svg" />
-  <img alt="QA Verification Principles" src="./assets/qa-strip-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/process-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/process-light.svg" />
+  <img alt="How a test becomes a verdict: Observe, Isolate, Automate, Verdict" src="./assets/process-dark.svg" width="100%" />
 </picture>
 
 <br/>
 
-## Selected Work
+## Flagship Work
 
-### QA & AI Agent Tooling
+<table>
+  <tr>
+    <td width="56%" valign="top">
+      <sub>01 · PRIMARY FOCUS</sub>
+      <h3><code>blu*</code> QA &amp; AI Agent Suite</h3>
+      <p>Open-standard skills and tooling built to keep AI coding agents grounded in real tests, architecture, and runtime checks.</p>
+      <ul>
+        <li><a href="https://github.com/YotaGod/blupaw"><b>blupaw</b></a>: Generates and runs evidence-based Playwright E2E tests derived directly from application routes, UI components, and user journeys.</li>
+        <li><a href="https://github.com/YotaGod/bluArc"><b>bluArc</b></a>: Persistent architectural memory for AI coding agents, built in Python.</li>
+        <li><a href="https://github.com/YotaGod/bluwus"><b>bluwus</b></a> &amp; <a href="https://github.com/YotaGod/bluapi"><b>bluapi</b></a>: Utility skills for keeping Supabase instances awake and running API checks.</li>
+      </ul>
+    </td>
+    <td width="44%" valign="top">
+      <sub>02 · SYSTEMS &amp; OFFLINE CRAFT</sub>
+      <h3>Full-Stack &amp; Local Software</h3>
+      <p>End-to-end applications built to solve real workflow problems cleanly, online and offline.</p>
+      <ul>
+        <li><a href="https://github.com/YotaGod/JelajahNusantara"><b>JelajahNusantara</b></a> (<a href="https://jelajah-nusantara-six.vercel.app">Live</a>): Indonesian tourism directory in TypeScript with regional and super-admin management.</li>
+        <li><a href="https://github.com/YotaGod/Fiso"><b>Fiso</b></a>: 100% offline desktop app in Python and PySide6 that automatically sorts large local photo libraries without internet access.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-Tools built around software verification, test evidence, and repeatable workflows for coding agents.
+<br/>
 
-- [**blupaw**](https://github.com/YotaGod/blupaw): Open-standard AI agent skill for generating and running evidence-based Playwright E2E tests from actual routes, components, and user journeys.
-- [**bluArc**](https://github.com/YotaGod/bluArc): Persistent architectural memory for AI coding agents, written in Python.
-- [**bluwus**](https://github.com/YotaGod/bluwus) & [**bluapi**](https://github.com/YotaGod/bluapi): Small automation skills for keeping Supabase instances awake and handling API checks.
+## Field Index
 
-### Web Applications
-
-- [**JelajahNusantara**](https://github.com/YotaGod/JelajahNusantara) ([Live](https://jelajah-nusantara-six.vercel.app)): Indonesian travel directory in TypeScript with regional admin and super-admin management.
-- [**PingMe**](https://github.com/YotaGod/PingMe---BotTelegram) ([Live](https://ping-me-bot.vercel.app)): Personal reminder app built with Next.js, Supabase, and Telegram notifications.
-- [**SeputarDunia**](https://github.com/YotaGod/SeputarDunia): CodeIgniter 4 news portal with Midtrans subscriptions and GNews integration.
-- [**Kabarin**](https://github.com/YotaGod/Kabarin): Smart city public reporting platform that classifies and routes citizen reports.
-- [**SmartRank.Tech**](https://github.com/YotaGod/smartrank-tech): Smartphone recommendation system using AHP and TOPSIS decision methods.
-
-### Data, Desktop & Games
-
-- [**Tangerang Live Sentiment Analysis**](https://github.com/YotaGod/Tangerang-Live-Sentiment-Analysis) ([Dashboard](https://dashboard-sentimen-analysis.streamlit.app/)): Public app review collection, deep learning sentiment pipeline, and Streamlit dashboard.
-- [**AlfaGift Sentiment Analysis**](https://github.com/YotaGod/Analisis-Sentimen-AlfaGift) ([Kaggle](https://www.kaggle.com/code/ilhamrizalulfath/sentiment-review-alfagift-using-bilstm)): BiLSTM sentiment model trained on AlfaGift user reviews.
-- [**Fiso**](https://github.com/YotaGod/Fiso): Offline desktop app in Python and PySide6 for sorting large local photo libraries without internet access.
-- [**Treasure Hunters**](https://github.com/YotaGod/Treasure-Hunters-Game) ([Play](https://treasure-hunters-game.vercel.app)): 2D pirate platformer built with Phaser 3 and Vite.
-- [**YotaLeague**](https://github.com/YotaGod/YotaLeague) ([Live](https://yotagod.github.io/YotaLeague/)) & [**TimerFocus**](https://github.com/YotaGod/TimerFocus) ([Live](https://timer-focus-pi.vercel.app)): eFootball tournament bracket manager and a lightweight focus timer.
+| Project | Domain | Summary | Links |
+|:---|:---|:---|:---|
+| [**PingMe**](https://github.com/YotaGod/PingMe---BotTelegram) | Web & Bot | Personal reminder app with Next.js, Supabase, snoozing, and Telegram alerts | [Repo](https://github.com/YotaGod/PingMe---BotTelegram) · [Live](https://ping-me-bot.vercel.app) |
+| [**SeputarDunia**](https://github.com/YotaGod/SeputarDunia) | Web | CodeIgniter 4 news portal with Midtrans subscriptions and GNews integration | [Repo](https://github.com/YotaGod/SeputarDunia) |
+| [**Kabarin**](https://github.com/YotaGod/Kabarin) | Civic Tech | Smart city reporting platform that classifies and routes citizen issues | [Repo](https://github.com/YotaGod/Kabarin) |
+| [**SmartRank.Tech**](https://github.com/YotaGod/smartrank-tech) | Decision System | Smartphone recommender combining dynamic AHP weighting and TOPSIS ranking | [Repo](https://github.com/YotaGod/smartrank-tech) |
+| [**Tangerang Live Sentiment**](https://github.com/YotaGod/Tangerang-Live-Sentiment-Analysis) | Data & ML | End-to-end app review collection, deep learning sentiment pipeline, and dashboard | [Repo](https://github.com/YotaGod/Tangerang-Live-Sentiment-Analysis) · [Dashboard](https://dashboard-sentimen-analysis.streamlit.app/) |
+| [**AlfaGift BiLSTM**](https://github.com/YotaGod/Analisis-Sentimen-AlfaGift) | Deep Learning | Bidirectional LSTM sentiment analysis trained on AlfaGift user reviews | [Repo](https://github.com/YotaGod/Analisis-Sentimen-AlfaGift) · [Kaggle](https://www.kaggle.com/code/ilhamrizalulfath/sentiment-review-alfagift-using-bilstm) |
+| [**Treasure Hunters**](https://github.com/YotaGod/Treasure-Hunters-Game) | 2D Game | Pirate platformer built with Phaser 3 and Vite | [Repo](https://github.com/YotaGod/Treasure-Hunters-Game) · [Play](https://treasure-hunters-game.vercel.app) |
+| [**YotaLeague**](https://github.com/YotaGod/YotaLeague) | Utility | Automated eFootball tournament bracket and league table engine | [Repo](https://github.com/YotaGod/YotaLeague) · [Live](https://yotagod.github.io/YotaLeague/) |
+| [**TimerFocus**](https://github.com/YotaGod/TimerFocus) | Utility | Minimalist web timer for tracking reading, study, and workout focus blocks | [Repo](https://github.com/YotaGod/TimerFocus) · [Live](https://timer-focus-pi.vercel.app) |
 
 <br/>
 
@@ -82,7 +96,7 @@ Auto-synced daily from GitHub pinned repositories.
 
 <br/>
 
-## Stack & Tools
+## Toolbox
 
 | Area | Tools |
 |:---|:---|
@@ -114,7 +128,7 @@ Auto-synced daily from GitHub pinned repositories.
 
 <br/>
 
-<!-- Editorial Quote Colophon -->
+<!-- Editorial Print Colophon -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/quote-light.svg" />

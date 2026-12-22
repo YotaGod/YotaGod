@@ -1,41 +1,99 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 184" width="100%" role="img" aria-label="Rizalul, Software Quality Assurance">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 246" width="100%" role="img" aria-label="Rizalul, Software Quality Assurance">
   <title>Rizalul | Software Quality Assurance</title>
-  <desc>Editorial profile masthead for Rizalul, Software Quality Assurance and Information Systems Graduate</desc>
+  <desc>Editorial QA dossier masthead for Rizalul, Software Quality Assurance and Information Systems Graduate</desc>
   <style>
     .serif { font-family: Georgia, 'Times New Roman', Times, serif; }
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .trace-pulse { stroke-dasharray: 28 240; stroke-dashoffset: 268; opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .trace-pulse {
+        opacity: 1;
+        animation: traceFlow 4.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+      }
+    }
+    @keyframes traceFlow {
+      0% { stroke-dashoffset: 268; opacity: 0; }
+      10% { opacity: 1; }
+      82% { opacity: 1; }
+      100% { stroke-dashoffset: -40; opacity: 0; }
+    }
   </style>
 
-  <!-- Canvas -->
-  <rect x="0" y="0" width="1000" height="184" rx="10" fill="#0d1117"/>
+  <!-- Outer sheet -->
+  <rect x="0" y="0" width="1000" height="246" rx="10" fill="#0d1117"/>
 
-  <!-- Top broadsheet double rule -->
-  <line x1="24" y1="18" x2="976" y2="18" stroke="#6e7681" stroke-width="2"/>
-  <line x1="24" y1="23" x2="976" y2="23" stroke="#30363d" stroke-width="1"/>
+  <!-- Print registration marks -->
+  <path d="M9 14 H19 M14 9 V19" stroke="#6e7681" stroke-width="1" opacity="0.7"/>
+  <path d="M981 14 H991 M986 9 V19" stroke="#6e7681" stroke-width="1" opacity="0.7"/>
+  <path d="M9 232 H19 M14 227 V237" stroke="#6e7681" stroke-width="1" opacity="0.7"/>
+  <path d="M981 232 H991 M986 227 V237" stroke="#6e7681" stroke-width="1" opacity="0.7"/>
 
-  <!-- Running metadata line -->
-  <text x="24" y="44" class="mono" font-size="11.5" fill="#8b949e">PROFILE SHEET · INDONESIA</text>
-  <text x="976" y="44" class="mono" font-size="11.5" fill="#8b949e" text-anchor="end">TESTING · AUTOMATION · WEB SYSTEMS</text>
-  <line x1="24" y1="54" x2="976" y2="54" stroke="#30363d" stroke-width="1"/>
+  <!-- Top broadsheet double hairline -->
+  <line x1="28" y1="26" x2="972" y2="26" stroke="#6e7681" stroke-width="2"/>
+  <line x1="28" y1="31" x2="972" y2="31" stroke="#30363d" stroke-width="1"/>
 
-  <!-- Main Display Title -->
-  <text x="24" y="114" class="serif" font-size="52" font-weight="700" fill="#f0f6fc" letter-spacing="0.4">Rizalul</text>
+  <!-- Running edition header -->
+  <text x="28" y="51" class="mono" font-size="11" font-weight="600" fill="#8b949e">DOSSIER 01 · INDONESIA</text>
+  <text x="500" y="51" class="mono" font-size="11" fill="#8b949e" text-anchor="middle">QUALITY ENGINEERING &amp; SYSTEMS</text>
+  <text x="972" y="51" class="mono" font-size="11" font-weight="600" fill="#3fb950" text-anchor="end">STATUS: VERIFYING</text>
+  <line x1="28" y1="61" x2="972" y2="61" stroke="#30363d" stroke-width="1"/>
 
-  <!-- Subtitle & Credentials -->
-  <text x="26" y="144" class="sans" font-size="16" font-weight="500" fill="#9198a1">Software Quality Assurance · Information Systems Graduate</text>
+  <!-- Vertical editorial column rule separating identity and schematic -->
+  <line x1="604" y1="74" x2="604" y2="206" stroke="#30363d" stroke-width="1"/>
 
-  <!-- Right: Angled QA Inspection Stamp (ink-press style, no glow) -->
-  <g transform="translate(866, 112) rotate(-6)">
-    <rect x="-86" y="-34" width="172" height="68" rx="6" fill="#12261e" stroke="#238636" stroke-width="1.8"/>
-    <rect x="-80" y="-28" width="160" height="56" rx="3" fill="none" stroke="#3fb950" stroke-width="1" stroke-dasharray="4 3"/>
-    <!-- Checkmark glyph -->
-    <path d="M-64 -1 L-56 7 L-42 -9" fill="none" stroke="#3fb950" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="-30" y="-3" class="mono" font-size="13" font-weight="700" fill="#3fb950" letter-spacing="1.2">QA VERIFIED</text>
-    <text x="-30" y="14" class="mono" font-size="10" fill="#9198a1">PROCESS FIRST</text>
+  <!-- LEFT: Strong serif display identity -->
+  <text x="28" y="132" class="serif" font-size="66" font-weight="700" fill="#f0f6fc" letter-spacing="-0.6">Rizalul</text>
+
+  <!-- Accent hairline bar under name -->
+  <rect x="30" y="146" width="54" height="3" fill="#3fb950"/>
+  <line x1="92" y1="147.5" x2="574" y2="147.5" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Role & degree (single text with tspan so spacing never collides across OS fonts) -->
+  <text x="30" y="175" class="sans" font-size="15.5">
+    <tspan font-weight="600" fill="#f0f6fc">Software Quality Assurance</tspan>
+    <tspan fill="#8b949e">  ·  </tspan>
+    <tspan font-weight="400" fill="#b1bac4">Information Systems Graduate</tspan>
+  </text>
+
+  <!-- Grounded human thesis line -->
+  <text x="30" y="201" class="sans" font-size="13.5" fill="#8b949e">Studying how systems fail, then building tests and tools so they fail less.</text>
+
+  <!-- RIGHT: Precision QA Verification Schematic (SPEC -> TRACE -> ASSERT -> PASS) -->
+  <g transform="translate(626, 74)">
+    <text x="0" y="11" class="mono" font-size="10.5" font-weight="700" fill="#8b949e">VERIFICATION TRACE // BENCH 01</text>
+
+    <!-- Stepped schematic connector path routing cleanly into QA PASS -->
+    <path d="M 38 42 H 126 V 72 H 196 V 42 H 284 V 74" fill="none" stroke="#6e7681" stroke-width="1.5" stroke-linejoin="round"/>
+    <!-- Purposeful single-trace motion respecting prefers-reduced-motion -->
+    <path class="trace-pulse" d="M 38 42 H 126 V 72 H 196 V 42 H 284 V 74" fill="none" stroke="#3fb950" stroke-width="2.2" stroke-linejoin="round"/>
+
+    <!-- Node 1: SPEC -->
+    <rect x="0" y="28" width="74" height="28" rx="4" fill="#161b22" stroke="#6e7681" stroke-width="1.2"/>
+    <text x="37" y="46" class="mono" font-size="11" font-weight="700" fill="#f0f6fc" text-anchor="middle">SPEC</text>
+
+    <!-- Node 2: TRACE -->
+    <rect x="88" y="58" width="80" height="28" rx="4" fill="#161b22" stroke="#6e7681" stroke-width="1.2"/>
+    <text x="128" y="76" class="mono" font-size="11" font-weight="700" fill="#f0f6fc" text-anchor="middle">TRACE</text>
+
+    <!-- Node 3: ASSERT -->
+    <rect x="172" y="28" width="82" height="28" rx="4" fill="#161b22" stroke="#6e7681" stroke-width="1.2"/>
+    <text x="213" y="46" class="mono" font-size="11" font-weight="700" fill="#f0f6fc" text-anchor="middle">ASSERT</text>
+
+    <!-- Node 4: PASS Stamp (angled ink press, cleanly cleared of left caption) -->
+    <g transform="translate(284, 98) rotate(-5)">
+      <rect x="-60" y="-23" width="120" height="46" rx="5" fill="#12261e" stroke="#2ea043" stroke-width="1.8"/>
+      <rect x="-55" y="-18" width="110" height="36" rx="3" fill="none" stroke="#3fb950" stroke-width="1" stroke-dasharray="4 3"/>
+      <path d="M-43 -1 L-36 6 L-24 -7" fill="none" stroke="#3fb950" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="-15" y="-1" class="mono" font-size="11.5" font-weight="700" fill="#3fb950" letter-spacing="0.6">QA PASS</text>
+      <text x="-15" y="12" class="mono" font-size="9" fill="#b1bac4">PROCESS FIRST</text>
+    </g>
+
+    <!-- Clean left-aligned spec caption well clear of stamp -->
+    <text x="0" y="118" class="mono" font-size="10.5" fill="#8b949e">OBSERVE · ISOLATE · VERIFY</text>
   </g>
 
-  <!-- Bottom rule -->
-  <line x1="24" y1="166" x2="976" y2="166" stroke="#30363d" stroke-width="1"/>
-  <line x1="24" y1="170" x2="976" y2="170" stroke="#6e7681" stroke-width="1.5"/>
+  <!-- Bottom broadsheet rule -->
+  <line x1="28" y1="220" x2="972" y2="220" stroke="#30363d" stroke-width="1"/>
+  <line x1="28" y1="225" x2="972" y2="225" stroke="#6e7681" stroke-width="1.8"/>
 </svg>
